@@ -1,0 +1,1 @@
+Warriorlib implements a structure for subsystems. They are managed through the SubsystemManager class. Each subsystem must implement an outputToDashboard method and zeroSensors method, that each get called whenever SubsystemManager's corresponding methods are called.
