@@ -1,0 +1,1 @@
+Warriorlib provides a wrapper class for the ADXRS453 gyro on the Spartan Board that implements an auto-calibrator. It also provides a base PWM RGB LED strip class, and a utility class for the management of CAN Talon SRX objects
