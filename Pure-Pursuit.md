@@ -1,6 +1,7 @@
-To utilize the Pure Pursuit functionality, your drivetrain class should extend DriveTrainBase and implement the methods it specifies properly. Units should be inches and seconds. For Talons, keep in mind that the default unit for the Talon API is sensor units per 100 milliseconds, so implement your velocity methods accordingly.
+To utilize the Pure Pursuit functionality, your drivetrain class should extend DriveTrainBase and implement the methods it specifies properly. Units should be inches and seconds. For Talons, keep in mind that the default unit for the Talon API is sensor units per 100 milliseconds, so implement your velocity methods accordingly. As for your rotation angle, we typically use 90 degrees as the starting angle. With a PigeonIMU, we simply add 90 degrees to the angle given by the API.
 
 Before anything else relating to Pure Pursuit is initialized, your drivetrain must be given to warriorlib. Also, the PoseEstimator must be used in order to track the robot's position. Here is a basic example demoing the path generator and tracker as well.
+
 ```
 DriveTrainBase driveTrain;
 PoseEstimator poseEstimator;
@@ -48,9 +49,9 @@ public void autonomousInit() {
 In this case PurePursuitTestMode is a simple auto mode that runs the PurePursuitAction.
 ```
 public class PurePursuitTestMode extends AutoModeBase {
-	@Override
-	protected void routine() throws AutoModeEndedException {
-		runAction(new PurePursuitAction());
-	}
+    @Override
+    protected void routine() throws AutoModeEndedException {
+        runAction(new PurePursuitAction());
+    }
 }
 ```
