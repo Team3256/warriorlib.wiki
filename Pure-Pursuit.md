@@ -1,3 +1,5 @@
+# Summary
+
 To utilize the Pure Pursuit functionality, your drivetrain class should extend DriveTrainBase and implement the methods it specifies properly. Units should be inches and seconds. For Talons, keep in mind that the default unit for the Talon API is sensor units per 100 milliseconds, so implement your velocity methods accordingly. As for your rotation angle, we typically use 90 degrees as the starting angle. With a PigeonIMU, we simply add 90 degrees to the angle given by the API.
 
 Before anything else relating to Pure Pursuit is initialized, your drivetrain must be given to warriorlib. Also, the PoseEstimator must be used in order to track the robot's position. Here is a basic example demoing the path generator and tracker as well.
@@ -30,6 +32,7 @@ public void robotInit() {
     purePursuitTracker = PurePursuitTracker.getInstance();
     purePursuitTracker.setRobotTrack(Constants.robotTrack);
     purePursuitTracker.setPath(path, Constants.lookaheadDistance);
+    purePursuitTracker.setFeedbackMultiplier(Constants.maxVel * Constants.kP);
 }
 
 @Override
@@ -55,3 +58,9 @@ public class PurePursuitTestMode extends AutoModeBase {
     }
 }
 ```
+
+# Details
+- For path smoothing, a = 1-b and both a and b should be between 0 and 1. Ideally b should fall in the 0.7-0.9 range. The higher the b value, the smoother the path.
+- lookaheadDistance is simply the distance of how far along the path we should "pursue"
+- maxVelk defines how fast we turn, and should be set between 1-5
+- feedback is supported, where kP should be around 0.01. The higher kP is, the more we compensate for being off the targeted velocity. However, too high of a kP value will cause oscillations
