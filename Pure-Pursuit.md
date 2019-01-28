@@ -12,7 +12,7 @@ PurePursuitTracker purePursuitTracker;
 
 @Override
 public void robotInit() {
-    driveTrain = YourDriveTrainClass.getInstance();
+    driveTrain = YourDriveTrainClass.getInstance(); //singleton pattern is recommended
     DriveTrainBase.setDriveTrain(driveTrain);
 
     autoLooper = new Looper(1 / 50D); //recommended loop time
