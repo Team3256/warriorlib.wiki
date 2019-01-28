@@ -67,7 +67,7 @@ public class PurePursuitTestMode extends AutoModeBase {
 - feedback is supported, where kP should be around 0.01. The higher kP is, the more we compensate for being off the targeted velocity. However, too high of a kP value will cause oscillations.
 - warriorlib is designed to process Pure Pursuit velocities resulting in inches per second, rather than a scaled value from -1 to 1. This is why kP is multiplied by maxVel with our Pure Pursuit feedback implementation. Make sure you implement your drivetrain methods accordingly. Using other units (for time especially) may cause unexpected behavior.
 - when PurePursuitAction finishes, it automatically resets your drivetrain gyro and encoders using the methods specified in DriveTrainBase. Make sure you implement them properly!
-- generating paths in robot code is not recommended, and we are working on implementing saving and reading paths from files.
+- generating paths in robot code is not recommended, because of time constraints and the increased complexity of multiple/longer paths. We are working on implementing saving and reading paths from files.
 
 # References
 - We used [Team 1712's Pure Pursuit whitepaper](https://www.chiefdelphi.com/t/paper-implementation-of-the-adaptive-pure-pursuit-controller/166552) for this implementation. To truly understand the ins and outs of the algorithm, read this.
