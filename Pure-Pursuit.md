@@ -31,8 +31,8 @@ public void robotInit() {
 
     purePursuitTracker = PurePursuitTracker.getInstance();
     purePursuitTracker.setRobotTrack(Constants.robotTrack);
-    purePursuitTracker.setPath(path, Constants.lookaheadDistance);
     purePursuitTracker.setFeedbackMultiplier(Constants.maxVel * Constants.kP);
+    purePursuitTracker.setPath(path, Constants.lookaheadDistance);
 }
 
 @Override
