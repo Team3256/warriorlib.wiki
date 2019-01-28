@@ -68,3 +68,4 @@ public class PurePursuitTestMode extends AutoModeBase {
 
 # References
 - We used [Team 1712's Pure Pursuit whitepaper](https://www.chiefdelphi.com/t/paper-implementation-of-the-adaptive-pure-pursuit-controller/166552) for this implementation.
+- Code for advanced pose estimation was based on Team 254’s implementation.
