@@ -69,5 +69,5 @@ public class PurePursuitTestMode extends AutoModeBase {
 - when PurePursuitAction finishes, it automatically resets your drivetrain gyro and encoders using the methods specified in DriveTrainBase. Make sure you implement them properly!
 
 # References
-- We used [Team 1712's Pure Pursuit whitepaper](https://www.chiefdelphi.com/t/paper-implementation-of-the-adaptive-pure-pursuit-controller/166552) for this implementation.
+- We used [Team 1712's Pure Pursuit whitepaper](https://www.chiefdelphi.com/t/paper-implementation-of-the-adaptive-pure-pursuit-controller/166552) for this implementation. To truly understand the ins and outs of the algorithm, read this.
 - Code for advanced pose estimation was based on Team 254’s implementation.
