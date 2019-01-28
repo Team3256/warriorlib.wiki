@@ -1,4 +1,4 @@
-To get warriorlib into your robot project, simply add the following into your build.gradle:
+To get warriorlib into your robot project, simply add/modify the following in your build.gradle:
 
 ```
 allprojects {
