@@ -61,6 +61,9 @@ public class PurePursuitTestMode extends AutoModeBase {
 
 # Details
 - For path smoothing, a = 1-b and both a and b should be between 0 and 1. Ideally b should fall in the 0.7-0.9 range. The higher the b value, the smoother the path.
-- lookaheadDistance is simply the distance of how far along the path we should "pursue"
+- lookaheadDistance is simply the distance of how far along the path we should "pursue", typically 15-24 inches
 - maxVelk defines how fast we turn, and should be set between 1-5
 - feedback is supported, where kP should be around 0.01. The higher kP is, the more we compensate for being off the targeted velocity. However, too high of a kP value will cause oscillations.
+
+# References
+- We used [Team 1712's Pure Pursuit whitepaper](https://www.chiefdelphi.com/t/paper-implementation-of-the-adaptive-pure-pursuit-controller/166552) for this implementation.
