@@ -64,7 +64,7 @@ public class PurePursuitTestMode extends AutoModeBase {
 - lookaheadDistance is simply the distance of how far along the path we should "pursue", typically 15-24 inches
 - maxVelk is proportional to how fast we turn, and should be set between 1-5
 - feedback is supported, where kP should be around 0.01. The higher kP is, the more we compensate for being off the targeted velocity. However, too high of a kP value will cause oscillations.
-- warriorlib is designed to output Pure Pursuit velocities in inches per second, rather than a scaled value from -1 to 1. This is why kP is multiplied by maxVel with our Pure Pursuit feedback implementation. Make sure you implement your drivetrain methods accordingly. Using other units may cause unexpected behavior.
+- warriorlib is designed to process Pure Pursuit velocities resulting in inches per second, rather than a scaled value from -1 to 1. This is why kP is multiplied by maxVel with our Pure Pursuit feedback implementation. Make sure you implement your drivetrain methods accordingly. Using other units (for time especially) may cause unexpected behavior.
 
 # References
 - We used [Team 1712's Pure Pursuit whitepaper](https://www.chiefdelphi.com/t/paper-implementation-of-the-adaptive-pure-pursuit-controller/166552) for this implementation.
