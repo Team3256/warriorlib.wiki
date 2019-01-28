@@ -60,6 +60,7 @@ public class PurePursuitTestMode extends AutoModeBase {
 
 # Details
 - For path smoothing, a = 1-b and both a and b should be between 0 and 1. Ideally b should fall in the 0.7-0.9 range. The higher the b value, the smoother the path.
+- spacing is the distance between points along the path: the path generator will inject points along the coordinates you specify, at the given spacing.
 - tolerance is the maximum change per single smoothing iteration. If tolerance is exceeded, the smoothing algorithm runs again. This repeats until the change in the path is below the tolerance, which should be set around 0.001. If this value is too low, the smoothing might never converge, so try raising the tolerance if this occurs.
 - lookaheadDistance is simply the distance of how far along the path we should "pursue", typically 15-24 inches
 - maxVel and maxAccel are in in/s and in/s^2 respectively. For reference our 2019 robot uses 276 in/s for max velocity and 100 in/s^2 for max acceleration.
