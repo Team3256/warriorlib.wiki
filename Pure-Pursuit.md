@@ -48,7 +48,7 @@ public void autonomousInit() {
     autoModeExecuter.start();
 }
 ```
-Note that it is recommended to stop autoLooper in disabledInit, teleopInit, etc. In this case PurePursuitTestMode is a simple auto mode that runs the PurePursuitAction.
+Note that it is recommended to stop the auto looper in disabledInit, teleopInit, etc., as well as reset the drivetrain, pose estimator, and Pure Pursuit Tracker whenever possible. In this case PurePursuitTestMode is a simple auto mode that runs the PurePursuitAction.
 ```
 public class PurePursuitTestMode extends AutoModeBase {
     @Override
