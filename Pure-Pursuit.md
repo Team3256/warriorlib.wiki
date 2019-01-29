@@ -31,7 +31,7 @@ public void robotInit() {
 
     purePursuitTracker = PurePursuitTracker.getInstance();
     purePursuitTracker.setRobotTrack(Constants.robotTrack);
-    purePursuitTracker.setFeedbackMultiplier(Constants.maxVel * Constants.kP);
+    purePursuitTracker.setFeedbackMultiplier(Constants.kP);
     purePursuitTracker.setPath(path, Constants.lookaheadDistance);
 }
 
@@ -65,8 +65,8 @@ public class PurePursuitTestMode extends AutoModeBase {
 - lookaheadDistance is simply the distance of how far along the path we should "pursue", typically 15-24 inches
 - maxVel and maxAccel are in in/s and in/s^2 respectively. For reference our 2019 robot uses 276 in/s for max velocity and 100 in/s^2 for max acceleration.
 - maxVelk is proportional to how fast we turn, and should be set between 1-5
-- feedback is supported, where kP should be around 0.01. The higher kP is, the more we compensate for being off the targeted velocity. However, too high of a kP value will cause oscillations.
-- warriorlib is designed to process Pure Pursuit velocities resulting in inches per second, rather than a scaled value from -1 to 1. This is why kP is multiplied by maxVel with our Pure Pursuit feedback implementation. Make sure you implement your drivetrain methods accordingly. Using other units (for time especially) may cause unexpected behavior.
+- feedback is supported, where kP should be around 0.001. The higher kP is, the more we compensate for being off the targeted velocity. However, too high of a kP value will cause oscillations.
+- warriorlib is designed to process Pure Pursuit velocities resulting in inches per second, rather than a scaled value from -1 to 1. Make sure you implement your drivetrain methods accordingly. Using other units (for time especially) may cause unexpected behavior.
 - PurePursuitAction resets the drivetrain, as well as the pose estimator and tracker upon starting and finishing. While running, it updates the tracker and sets drivetrain velocities accordingly. Make sure all methods are implemented properly in order to ensure intended behavior.
 - generating paths in robot code is not recommended, because of time constraints and the increased complexity of multiple/longer paths. We are working on implementing saving and reading paths from files.
 
